@@ -1,5 +1,3 @@
-# This page is to document code coverage research.
-
 ## Coverage.py
 Coverage.py is one of the most popular code coverage tools for Python. It uses code analysis tools and tracing hooks provided in Python standard library to measure coverage. It runs on major versions of CPython, PyPy, Jython and IronPython. You can use Coverage.py with both unittest and Pytest.
 
