@@ -7,6 +7,7 @@ First steps with Python
 - similarities with Ruby observed - self behaves as instance variables. 
 
 `def __init__(self, text):
+
 self.text = text
 `
 
