@@ -16,3 +16,5 @@ Machine code - has the least abstraction, the more high-level code the more abst
 
 **FINDING** Recognition of the complexity of our MVP. Assumed that it will be a quite straightforward process, but once we understood the essence of the translation between the user input, tokeniser, checker of the grammar rules (evaluation) and return it became apparent that we should start from the simplest possible translation - a single letter. That created a new perspective of how far the MVP was at this stage.
 
+* Input to the Interpreter should always be a string. 
+
