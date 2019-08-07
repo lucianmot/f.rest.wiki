@@ -14,5 +14,5 @@ Machine code - has the least abstraction, the more high-level code the more abst
 * Creating the list of tokens types
 * Creating a method tokeniser that is going to take a string, iterate through it and spit out a token. 
 
-**FINDING ** Recognition of the complexity of our MVP. Assumed that it will be a quite straightforward process, but once we understood the essence of the translation between the user input, tokeniser, checker of the grammar rules (evaluation) and return it became apparent that we should start from the simplest possible translation - a single letter. 
+**FINDING** Recognition of the complexity of our MVP. Assumed that it will be a quite straightforward process, but once we understood the essence of the translation between the user input, tokeniser, checker of the grammar rules (evaluation) and return it became apparent that we should start from the simplest possible translation - a single letter. 
 
