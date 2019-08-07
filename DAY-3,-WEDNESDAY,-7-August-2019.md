@@ -1,4 +1,4 @@
-## Morning session: 
+### Morning research session: 
 
 * Interpreter directly runs source language (Python, not Forest (?)), while compiler translates the instructions to machine code. --> we are certain we are building an interpreter. 
 
@@ -8,3 +8,9 @@
 
 * Machine code is binary code not readable for a human. Low-level languages: Machine language, Assembly - high-level C/Java/Python.
 Machine code - has the least abstraction, the more high-level code the more abstraction present. Abstraction = not literal representation. 
+
+### Mob programming: 
+
+* Creating the list of tokens types
+* Creating a method tokeniser that is going to take a string, iterate through it and spit out a token. 
+
