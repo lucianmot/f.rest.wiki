@@ -18,3 +18,5 @@ Machine code - has the least abstraction, the more high-level code the more abst
 
 * Input to the Interpreter should always be a string. 
 
+* MVP achieved. 
+
