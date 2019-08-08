@@ -17,9 +17,11 @@ Use coverage run to run your program and gather data:
 
 # then instead do:
 
-```$ coverage run my_program.py arg1 arg2
+```
+$ coverage run my_program.py arg1 arg2
 blah blah ..your program's output.. blah blah
-Use coverage report to report on the results:```
+Use coverage report to report on the results:
+```
 
 `$ coverage report -m`
 ```
