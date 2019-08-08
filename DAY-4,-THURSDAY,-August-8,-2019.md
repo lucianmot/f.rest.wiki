@@ -1,8 +1,8 @@
-## Morning session 
+### Morning session 
 
 Shared MVP with Sophie
 
-## MOB SESSION
+### Mob Session
 
 We have refactored code to divide class Interpreter to Tokeniser and Parser, with Interpreter as the overarching class. 
 
