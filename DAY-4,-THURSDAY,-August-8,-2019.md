@@ -1,7 +1,8 @@
 ### Morning session 
 
 Code coverage tool coverage.py connected with the project. 
-Shared MVP with Sophie.
+
+The MVP shared with Sophie.
 
 ### Mob Session
 
